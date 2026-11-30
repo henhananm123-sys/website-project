@@ -21,6 +21,7 @@
       - parking-net
     volumes:
       - ./camera-drop/images:/usr/local/apache2/htdocs/images:ro
+      - ./camera-drop/images/manifest.json:/usr/local/apache2/htdocs/api/manifest.json:ro
     restart: unless-stopped
 
 networks:
